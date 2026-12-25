@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imperium Gym Stack — Open-Source Research</title>
+  <meta name="description" content="Verified comparison of 22 open-source workout trackers, exercise datasets, and red muscle-map highlighters for the Imperium gym stack.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1016'/%3E%3Cpath d='M8 22c3-8 5-12 8-12s5 4 8 12' fill='none' stroke='%23ef2b3a' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='9' r='2.2' fill='%23ef2b3a'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM</strong>
+          <em>Gym Stack Research</em>
+        </span>
+      </a>
+      <nav class="jump" aria-label="Section navigation">
+        <a href="#findings">Findings</a>
+        <a href="#packs">Starter packs</a>
+        <a href="#tables">Tables</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#sources">Sources</a>
+        <a href="#credits">Licenses</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Verified 24 December 2026 · 22 local clones</p>
+          <h1>Open-source research for a Lyfta-style Imperium gym stack.</h1>
+          <p class="lede">Workout trackers, exercise animation libraries, and red muscle-pressure heatmaps — with licenses, GitHub Pages fit, and the assets that must stay out of a public repo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tables">Compare repositories</a>
+            <a class="btn btn-ghost" href="https://github.com/AliNikkhah2001/IMPERIUM-Gym">View on GitHub</a>
+            <a class="btn btn-ghost" href="RESEARCH.md">Full markdown report</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Research snapshot">
+          <img src="assets/screenshots/js-rich-body-highlighter-hero.png" alt="js-rich-body-highlighter front and back red muscle map">
+          <p>Primary web heatmap candidate: <a href="https://github.com/crmapache/js-rich-body-highlighter">crmapache/js-rich-body-highlighter</a> · MIT · default <code>#ff0000</code></p>
+        </aside>
+      </div>
+      <div class="wrap stats" id="stats"></div>
+    </section>
+
+    <section class="section" id="findings">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Key findings &amp; license alerts</p>
+          <h2>Four discoveries that change what Imperium can ship.</h2>
+        </header>
+        <div class="finding-grid" id="findings-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="packs">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Recommended starter packs</p>
+          <h2>Two honest paths: assemble Imperium, or self-host a ready stack.</h2>
+        </header>
+        <div class="pack-grid" id="pack-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="tables">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Interactive comparison tables</p>
+          <h2>Search and filter all 22 researched repositories.</h2>
+        </header>
+        <div class="toolbar">
+          <label class="search">
+            <span class="sr-only">Search repositories</span>
+            <input id="repo-search" type="search" placeholder="Search repo, license, stack, or note…" autocomplete="off">
+          </label>
+          <div class="chips" id="filter-chips" role="group" aria-label="Capability filters"></div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+        <div id="tables-root"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Visual screenshot &amp; animation gallery</p>
+          <h2>17 license-safe previews. Click any card to zoom.</h2>
+          <p class="section-note">Proprietary GymVisual GIFs are excluded. workout-guide art is CC BY-SA 4.0 — credit bryllim/workout-guide and Everkinetic.</p>
+        </header>
+        <div class="tabs" id="gallery-tabs" role="tablist" aria-label="Gallery categories"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sources">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">All researched repositories</p>
+          <h2>Every source, grouped by category.</h2>
+        </header>
+        <div class="source-grid" id="source-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="credits">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">License &amp; attribution</p>
+        <h2>Credit every source. Keep restricted media out of public releases.</h2>
+      </header>
+      <ul class="credit-list" id="credit-list"></ul>
+      <p class="fineprint">This site is a research index. It redistributes only the 17 license-safe preview images attached to this repository. Facts, URLs, licenses, and sizes are taken from <a href="RESEARCH.md">RESEARCH.md</a>, verified from local clones on 24 December 2026.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close preview">×</button>
+      <button class="lightbox-nav prev" type="button" id="lightbox-prev" aria-label="Previous image">‹</button>
+      <figure>
+        <img id="lightbox-image" alt="" src="assets/screenshots/js-rich-body-highlighter-hero.png">
+        <figcaption>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-caption"></p>
+          <p class="lightbox-meta">
+            <span id="lightbox-license"></span>
+            <a id="lightbox-source" href="#" target="_blank" rel="noopener noreferrer"></a>
+          </p>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav next" type="button" id="lightbox-next" aria-label="Next image">›</button>
+    </div>
+  </div>
+
+  <script src="data/repos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
